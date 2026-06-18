@@ -1,0 +1,18 @@
+{
+  "name": "RASA — Neurowellness Harian",
+  "short_name": "RASA",
+  "description": "Checklist neurowellness harian: bersyukur pagi, latihan napas siang, syukur dan catatan baik malam.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6EFE3",
+  "theme_color": "#C9603C",
+  "orientation": "portrait",
+  "lang": "id",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
